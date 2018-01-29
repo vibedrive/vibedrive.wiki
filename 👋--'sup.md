@@ -1,4 +1,4 @@
-Vibedrive is meant as a way for DJs to have access to their music library wherever they are.
+Vibedrive is intended to be a way for DJs to have access to their music library wherever they are.
 
 It aims to help you:
   - create links between songs and artists and labels and genres
