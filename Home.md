@@ -1,4 +1,4 @@
-# 'sup!
+# Vibedrive Documentation & Discussion
 
 Vibedrive is intended to be a way for DJs to have access to their music library wherever they are.
 
