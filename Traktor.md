@@ -23,6 +23,13 @@
   <HEAD COMPANY="www.native-instruments.com" PROGRAM="Traktor"></HEAD>
   <MUSICFOLDERS></MUSICFOLDERS>
   <COLLECTION ENTRIES="873">
+
+    <ENTRY MODIFIED_DATE="2017/12/27" MODIFIED_TIME="18672" TITLE="Rohaan - Basketball Court">
+      <LOCATION DIR="/:Users/:kareniel/:Music/:iTunes/:iTunes Media/:Music/:Unknown Artist/:Unknown Album/:" FILE="Rohaan - Basketball Court.wav" VOLUME="Macintosh HD" VOLUMEID="Macintosh HD"/>
+      <MODIFICATION_INFO AUTHOR_TYPE="user"/>
+      <INFO IMPORT_DATE="2017/12/27" FLAGS="8" FILESIZE="26676"/>
+    </ENTRY>
+
     <ENTRY 
       MODIFIED_DATE="2017/12/13" 
       MODIFIED_TIME="443" 
@@ -32,24 +39,22 @@
       TITLE="Dubstep 1" 
       ARTIST="Loopmasters">
       <LOCATION 
-        DIR="/:Library/:Application Support/:Native Instruments/:Traktor 2/:Factory Sounds/:" 
-        FILE="Loopmasters_Dubstep1.mp3" 
+        DIR="/:Users/:kareniel/:Music/:iTunes/:iTunes Media/:Music/:Unknown Artist/:Unknown Album/:" 
+        FILE="Rohaan - Basketball Court.wav" 
         VOLUME="Macintosh HD" 
-        VOLUMEID="Macintosh HD">
-      </LOCATION>
-      <MODIFICATION_INFO AUTHOR_TYPE="user"></MODIFICATION_INFO>
+        VOLUMEID="Macintosh HD"/>
+      <MODIFICATION_INFO AUTHOR_TYPE="user"/>
       <INFO 
         BITRATE="189720" 
-        GENRE="Dubstep" 
-        COMMENT="Tracks by www.loopmasters.com" 
+        GENRE="" 
+        COMMENT="" 
         COVERARTID="113/R1PI3ZDLWQMLAAASJ4B2AQZXI1ZD" 
         PLAYTIME="193" 
         PLAYTIME_FLOAT="192.078" 
-        IMPORT_DATE="2010/8/16" 
         RELEASE_DATE="2010/1/1" 
-        FLAGS="28" 
-        FILESIZE="5040">
-      </INFO>
+        IMPORT_DATE="2017/12/27" 
+        FLAGS="8" 
+        FILESIZE="26676"/>
       <TEMPO 
         BPM="140" 
         BPM_QUALITY="100">
@@ -76,33 +81,12 @@
   <PLAYLISTS>
     <NODE TYPE="FOLDER" NAME="$ROOT">
       <SUBNODES COUNT="11">
-        <NODE 
-          TYPE="PLAYLIST" 
-          NAME="Demo Remix Sets">
-          <PLAYLIST 
-            ENTRIES="4" 
-            TYPE="LIST" 
-            UUID="b40c7efb687c47eb8f117b22d6eb595f">
+        <NODE TYPE="PLAYLIST" NAME="playlist_2">
+          <PLAYLIST ENTRIES="32" TYPE="LIST" UUID="15408f670ef44842ae669819141ad170">
             <ENTRY>
               <PRIMARYKEY 
-                TYPE="SET" 
-                KEY="/:2012y05m09d_14h17m44s33409788396.set">
-          </PRIMARYKEY>
-            </ENTRY>
-            <ENTRY>
-              <PRIMARYKEY 
-                TYPE="SET" 
-                KEY="/:2012y05m09d_14h33m09s35693014335.set"/>
-            </ENTRY>
-            <ENTRY>
-              <PRIMARYKEY 
-                TYPE="SET" 
-                KEY="/:2012y05m09d_14h33m39s35767512426.set"/>
-            </ENTRY>
-            <ENTRY>
-              <PRIMARYKEY 
-                TYPE="SET" 
-                KEY="/:2012y05m09d_14h33m55s35807589894.set"/>
+                TYPE="TRACK" 
+                KEY="Macintosh HD/:Users/:kareniel/:Vibedrive/:Inbox/:Rohaan - Basketball Court.wav"/>
             </ENTRY>
           </PLAYLIST>
         </NODE>
