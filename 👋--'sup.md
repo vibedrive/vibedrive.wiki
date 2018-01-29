@@ -9,9 +9,9 @@ It aims to help you:
   - auto-generate playlists based on given rules across any tag
   - auto-tag files using open music data
   - stream audio at any bitrate (including FLAC)
-  - compatible with most dj software (traktor, serato, rekordbox, djay, virtualdj, etc.)  
-  - cross-platform (windows, mac, linux, android, ios, etc.)
 
-#### Things I'm trying to do
-  - encourage interoperability for electronic music software
-  - ...
+It's meant to:
+
+  - be compatible with most dj software (traktor, serato, rekordbox, djay, virtualdj, etc.)  
+  - be cross-platform (windows, mac, linux, android, ios, etc.)
+  - encourage interoperability in electronic music software
