@@ -1,10 +1,7 @@
-## `~/Music/Traktor/`
-
-
-## `~/Documents/Native Instruments/Traktor 2.11.0`
+- `OS X: Macintosh HD > Users > *Username* > Documents > Native Instruments > Traktor 2.*.*`
+- `Win: C: > Users > *Username* > My Documents > Native Instruments > Traktor 2.*.*`
 
 ```
-/Traktor 2.11.0
   /Backup
   /Coverart
   /History
@@ -137,3 +134,7 @@ AMARERERERERERERERERERERERA92ktc3N20taZ9y0ta3NzEtpcsz97e3e3Vvtqt393d
 /qiHxoWqiXxoWIyJiJm6eXyKd6VypnNaVyp3QREREREREREREA==
 
 ```
+
+---
+
+- [What Files and Folders does TRAKTOR Install on my System?](https://support.native-instruments.com/hc/en-us/articles/210274225-What-Files-and-Folders-does-TRAKTOR-Install-on-my-System-)
