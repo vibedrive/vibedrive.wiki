@@ -12,7 +12,6 @@ notable dependencies include:
 
 - nanocomponent
 - choo
-- 
 
 ## Node.js Daemon
 
