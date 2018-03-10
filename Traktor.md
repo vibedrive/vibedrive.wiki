@@ -1,3 +1,5 @@
+## Root Folder
+
 - `OS X: Macintosh HD > Users > *Username* > Documents > Native Instruments > Traktor 2.*.*`
 - `Win: C: > Users > *Username* > My Documents > Native Instruments > Traktor 2.*.*`
 
@@ -11,6 +13,24 @@
   collection.nml
   Traktor Settings.tsi
 ```
+
+#### Files changed when opening Traktor:
+- /dummy.dummy
+- /dummy
+
+#### Files changed when opening Traktor:
+- /Traktor Settings.tsi
+- /Backup/Settings/settings_2018y03m10d_13h12m35s.tsi
+- /Backup/Settings/settings_2017y12m12d_18h43m56s.tsi
+- /Logs/Analytics.offline
+- /Traktor Settings.tsi
+- /Traktor Settings.tsi
+- /Backup/Collection/collection.nml
+- /Backup/Collection/collection_2018y03m10d_13h12m38s.nml
+- /collectionNew.nml
+- /collection.nml
+- /Logs/Traktor.log
+
 
 ### `collection.nml`
 
