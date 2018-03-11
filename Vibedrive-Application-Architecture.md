@@ -1,5 +1,7 @@
 All of this is constantly moving, but here's where I am with the ideas about the Vibedrive architecture.
 
+![A diagram of the relationships between different Vibedrive modules](https://raw.githubusercontent.com/vibedrive/vibedrive/master/vd-apps-diagram-w-colors.png)
+
 ## Desktop App
 
 Built using the `electron` runtime. 
