@@ -1,7 +1,20 @@
 ## Root Folder
 
+The default path of the Root Directory is:
+
 - `OS X: Macintosh HD > Users > *Username* > Documents > Native Instruments > Traktor 2.*.*`
 - `Win: C: > Users > *Username* > My Documents > Native Instruments > Traktor 2.*.*`
+
+the TRAKTOR Root Directory contains the following files and subfolders:
+
+- collection.nml (file): This is the most important file of the Root Directory as it contains your current Track Collection. TRAKTOR loads this file every time the software is launched. If you perform changes in the Collection / Playlists, the file will be updated when closing the software. The file contains all the information regarding your tracks and their tags, as well as Playlists. It is created when TRAKTOR is launched on your system for the first time.
+
+- Traktor Settings.tsi (file): This files determines the layout of TRAKTOR as well as all user-defined parameters in the TRAKTOR Preferences menu. TRAKTOR loads this file everytime the software is launched. If you perform changes in the Preferences or in the layout of the TRAKTOR user interface, the file will be updated when closing the software. This file is created at the time of launching TRAKTOR for the first time via the Setup Wizard configuration menu.
+
+- Coverart (folder): When a music file (or the folder in which this file is contained) includes cover art information, TRAKTOR extracts this information at the time of import and places it into this folder in order to display the Cover Art in TRAKTOR's Browser.
+
+- History (folder): Contains all History Playlists. A History Playlist contains information on tracks played in a given TRAKTOR session. Each Playlist is generated if more than one track has been played in the Decks, and it is automatically saved when closing TRAKTOR. The History Playlists can be reached via the Explorer > Archive node in TRAKTOR's Browser.
+
 
 ```
   /Backup
