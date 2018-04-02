@@ -31,7 +31,7 @@ the TRAKTOR Root Directory contains the following files and subfolders:
 - /dummy.dummy
 - /dummy
 
-#### Files changed when opening Traktor:
+#### Files changed when closing Traktor:
 - /Traktor Settings.tsi
 - /Backup/Settings/settings_2018y03m10d_13h12m35s.tsi
 - /Backup/Settings/settings_2017y12m12d_18h43m56s.tsi
